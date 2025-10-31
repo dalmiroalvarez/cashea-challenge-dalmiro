@@ -1,0 +1,20 @@
+export const PRIORITIES = {
+  HIGH: 'HIGH',
+  MEDIUM: 'MEDIUM',
+  LOW: 'LOW',
+};
+
+export const PRIORITY_LABELS = {
+  [PRIORITIES.HIGH]: 'High',
+  [PRIORITIES.MEDIUM]: 'Medium',
+  [PRIORITIES.LOW]: 'Low',
+};
+
+export const PRIORITY_COLORS = {
+  [PRIORITIES.HIGH]: '#FF3B30',
+  [PRIORITIES.MEDIUM]: '#FF9500',
+  [PRIORITIES.LOW]: '#54A228',
+};
+
+export const PRIORITY_ORDER = [PRIORITIES.HIGH, PRIORITIES.MEDIUM, PRIORITIES.LOW];
+
